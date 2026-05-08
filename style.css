@@ -1,0 +1,139 @@
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    user-select: none; 
+}
+
+.hidden {
+    display: none;
+}
+
+.title_main {
+    position: absolute;
+    left: 625px; 
+    top: 90px; 
+    font-size: 45px; 
+}
+
+body {
+    font-family: Arial, sans-serif; 
+    background: linear-gradient(to bottom, rgba(47, 134, 255, 1), rgba(255, 196, 0, 1)); 
+    background-size: cover; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+    margin: 0; 
+}
+
+.container {
+    text-align: center; 
+    background: rgba(255, 255, 255, 0.8); 
+    padding: 14px; 
+    border-radius: 10px; 
+    max-width: 1200px; 
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3), -5px -5px 15px rgba(0, 0, 0, 0.1); 
+}
+
+input, button {
+    padding: 10px; 
+    margin: 5px; 
+    border-radius: 5px; 
+    border: 1px solid #ccc; 
+}
+
+#get-weather-btn {
+    background-color: #007BFF; 
+    color: white;
+    border: none; 
+    cursor: pointer;
+}#get-weather-btn:hover {
+    background-color: #004084; 
+}
+
+h3 {
+    margin-top: 20px; 
+}
+
+.tables-wrapper {
+    display: flex;
+    justify-content: space-around; 
+    flex-wrap: wrap; 
+}
+
+.table-container {
+    width: 45%; 
+    margin: 10px;
+    text-align: center; 
+}
+
+table {
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 8px; 
+    text-align: center; 
+}
+
+th {
+    background-color: #f4f4f4; 
+}
+
+.weather-description {
+    font-size: 1.2em; 
+    margin-bottom: 10px; 
+}
+
+.sunny {
+    color: rgb(255, 123, 0); 
+    font-weight: bold; 
+}.cloudy {
+    color: rgb(93, 93, 93); 
+    font-weight: bold; 
+}.rainy {
+    color: darkblue; 
+    font-weight: bold; 
+}
+
+#auto-weather-btn {
+    padding: 15px 30px; 
+    margin: 20px; 
+    border-radius: 5px;
+    background-color: #28a745;
+    color: white;
+    border: none; 
+    cursor: pointer; 
+    font-size: 1.2em; 
+}#auto-weather-btn:hover {
+    background-color: #006416;
+}
+
+.city-name {
+    margin: 0px; 
+}
+
+#home-btn {
+    padding: 10px 20px; 
+    margin: 20px; 
+    border-radius: 5px; 
+    background-color: #dc3545; 
+    color: white; 
+    border: none; 
+    cursor: pointer;
+    font-size: 1.2em; 
+}#home-btn:hover {
+    background-color: #80010d; 
+}
+
+#city-name {
+    padding: 0px; 
+    margin-top: 10px; 
+    margin-bottom: -6px; 
+    font-size: 40px; 
+}

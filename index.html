@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta   charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="title_main">Weather App</h1>
+
+    <div class="container">
+
+        <div id="main-ui">
+                <h1>Retrieve Manually</h1>
+                <input type="text" id="city-input" placeholder="Enter city name...">
+                <button id="get-weather-btn"><b>Get Weather</b></button>
+                
+                <h1>Retrieve Automatically</h1>
+                <button id="auto-weather-btn"><b>Weather in my City</b></button>    
+            </div>
+        
+        <div id="weather-info" class="hidden">
+            <h1 id="city-name"></h1>
+            <div class="tables-wrapper">
+                <div class="table-container">
+                    <h3>Weather <b><u>Today</u></b></h3>
+                    <p id="weather-description-today-table" class="weather-description"></p>
+                    <table id="hourly-table-today">
+                        <thead>
+                            <tr>
+                                <th>Hour</th>
+                                <th>Temperature (°C)</th>
+                            </tr>
+                        </thead>
+                        <tbody id="hourly-table-body-today">
+                        </tbody>
+                    </table>
+                </div>
+                <div class="table-container">
+                    <h3>Weather <b><u>Tomorrow</u></b></h3>
+                    <p id="weather-description-tomorrow-table" class="weather-description"></p>
+                    <table id="hourly-table-tomorrow">
+                        <thead>
+                            <tr>
+                                <th>Hour</th>
+                                <th>Temperature (°C)</th>
+                            </tr>
+                        </thead>
+                        <tbody id="hourly-table-body-tomorrow">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <button id="home-btn" class="hidden"><b>Home</b></button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
